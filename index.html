@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Caraosel</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    </head>
+    <body>
+      <div class="container">
+        <h2>caraousel example</h2>
+        <div id="my caraousel" class="caraousel slide" data-ride="caraousel">
+            <!--indicators-->
+            <ol class="caraousel-indicators">
+                <li data-target="#my caraousel" data-slide-to="0" class="active"></li>
+                <li data-target="#my caraousel" data-slide-to="1"></li>
+                <li data-target="#my caraousel" data-slide-to="2"></li>
+            </ol>
+            <!--wrapper for slides-->
+            <div class="caraousel-inner">
+                <div class="item-active">
+                    <img src="pic.jpg" alt="image 1">
+                </div>
+                <div class="item">
+                    <img src="pic1.jpg" alt="image 2">
+            </div>
+                <div class="item">
+                    <img src="pic2.jpg" alt="image 3">
+                </div>
+        </div>
+        <!--left and right controls-->
+        <a class="left caraousel control" href="" data slide="prev">
+        <span class="glyphicon glyphicon-chevron-left"></span>
+        <span class="sr-only">previous</span>
+        </a>
+        <a class="right caraousel control" href="" data slide="next">
+        <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+      </div>
+    </body>
+</html>
